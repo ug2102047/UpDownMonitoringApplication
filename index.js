@@ -7,7 +7,7 @@
  *
  */
 // dependencies
-const server = require('./lib/server');
+const server = require('./lib/server'); 
 const workers = require('./lib/workers');
 // app object - module scaffolding
 const app = {};
