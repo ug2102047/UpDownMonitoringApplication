@@ -1,6 +1,6 @@
 /*
  * Example environments file. Copy to `helpers/environments.js` and
- * fill real values locally (do NOT commit secrets).
+ * fill real values locally (do NOT commit secrets). 
  */
 
 const environments = {};
